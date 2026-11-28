@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprende HTML, CSS, JavaScript y Python desde cero, con ejemplos que puedes ejecutar en la misma página.">
+    <title>Aprende a Programar desde Cero | CodeDesdeCero</title>
+    <link rel="stylesheet" href="stylo/index.css">
+</head>
+<body class="portada">
+    <header class="encabezado">
+        <div class="logo"><h1>CodeDesdeCero</h1></div>
+        <button id="burger" type="button" aria-label="Abrir menú">☰</button>
+        <nav class="menu" id="menu" aria-label="Principal">
+            <a href="index.html">Inicio</a>
+            <a href="#intro">¿Cómo funciona?</a>
+            <a href="#panel">Mi panel</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#ejemplos">Ejemplos</a>
+            <a href="#ejercicios">Ejercicios</a>
+            <a href="#cuestionarios">Cuestionarios</a>
+            <a href="practica.html">Practicar</a>
+        </nav>
+    </header>
+
+    <main class="portada">
+        <section class="hero">
+            <h2>¡Bienvenido al mundo de la programación!</h2>
+            <p>Aprende HTML, CSS, JavaScript y Python desde cero. Todo el código se ejecuta aquí mismo: escribe, prueba y aprende.</p>
+            <a class="btn" href="#cursos">Comenzar a aprender</a>
+            <a class="btn" href="practica.html" style="margin-left:8px">Abrir el editor de código</a>
+        </section>
+
+
+        <section id="intro">
+            <div class="intro">
+                <div>
+                    <h2>¿Para qué sirve CodeDesdeCero?</h2>
+                    <p>Es una plataforma gratuita para que cualquier estudiante aprenda a programar desde cero, sin instalar nada. Lees una lección corta, <strong>cambias el código y lo ejecutas ahí mismo</strong>: así se aprende haciendo.</p>
+                    <p>Está pensada para estudiantes de secundaria y universidad, para quienes quieren aprender por su cuenta y para grupos de compañeros que estudian juntos.</p>
+                </div>
+                <div class="fig"><img src="img/estudiantes.svg" alt="Dos estudiantes aprendiendo a programar con una computadora"></div>
+            </div>
+            <h2 style="margin-top:36px">¿Cómo funciona?</h2>
+            <div class="pasos">
+                <div class="paso"><h3>Elige un curso</h3><p>HTML, CSS, JavaScript o Python. Empieza por HTML si nunca has programado.</p></div>
+                <div class="paso"><h3>Lee y prueba</h3><p>Cada lección trae un editor: modifica el ejemplo y pulsa «Ejecutar».</p></div>
+                <div class="paso"><h3>Practica con retos</h3><p>Resuelve retos que se comprueban solos. ¿Atascado? Pide una pista.</p></div>
+                <div class="paso"><h3>Sigue tu progreso</h3><p>Tu panel guarda lecciones, racha de estudio y logros en tu navegador.</p></div>
+            </div>
+            <div class="galeria">
+                <figure><img src="img/equipo.svg" alt="Un grupo de compañeros estudiando programación juntos"><figcaption>Aprende en equipo: comparte retos con tus compañeros.</figcaption></figure>
+                <figure><img src="img/logro.svg" alt="Una estudiante celebrando que terminó un reto"><figcaption>Celebra cada logro, por pequeño que sea.</figcaption></figure>
+            </div>
+        </section>
+
+        <section id="panel">
+            <h2>Mi panel de estudio</h2>
+            <p class="descripcion">Tu progreso se guarda en este navegador (si borras los datos del navegador, se reinicia).</p>
+            <div class="stats" id="stats"></div>
+            <div id="continuar"></div>
+            <h3>Progreso por curso</h3>
+            <div id="barras"></div>
+            <h3 style="margin-top:22px">Logros</h3>
+            <div class="insignias" id="insignias"></div>
+            <p style="margin-top:20px"><button type="button" class="mini" id="reiniciar">Reiniciar mi progreso</button></p>
+        </section>
+
+        <section id="cursos">
+            <h2>¿Sobre qué quieres aprender?</h2>
+            <div class="contenedor-cursos">
+                <div class="tarjeta">
+                    <img src="download.png" alt="Logo HTML">
+                    <h3>HTML</h3>
+                    <p>Crea la estructura de las páginas web.</p>
+                    <a href="html.html">Comenzar curso →</a>
+                    <div class="prog" data-curso="html" title="Tu progreso"><div></div></div>
+                </div>
+                <div class="tarjeta">
+                    <img src="download (2).png" alt="Logo CSS">
+                    <h3>CSS</h3>
+                    <p>Diseña páginas modernas y adaptables.</p>
+                    <a href="css.html">Comenzar curso →</a>
+                    <div class="prog" data-curso="css" title="Tu progreso"><div></div></div>
+                </div>
+                <div class="tarjeta">
+                    <img src="julo.png" alt="Logo JavaScript">
+                    <h3>JavaScript</h3>
+                    <p>Dale vida e interactividad a tus páginas.</p>
+                    <a href="javascript.html">Comenzar curso →</a>
+                    <div class="prog" data-curso="javascript" title="Tu progreso"><div></div></div>
+                </div>
+                <div class="tarjeta">
+                    <div class="emoji" aria-hidden="true">🐍</div>
+                    <h3>Python</h3>
+                    <p>El lenguaje ideal para dar tus primeros pasos.</p>
+                    <a href="python.html">Comenzar curso →</a>
+                    <div class="prog" data-curso="python" title="Tu progreso"><div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ejemplos">
+            <h2>Aprende con ejemplos</h2>
+            <p class="descripcion">Cambia el código y pulsa «Ejecutar» para ver qué pasa.</p>
+            <div class="contenedor-ejemplos" id="contenedor-ejemplos"></div>
+        </section>
+
+        <section id="ejercicios">
+            <h2>¡Pon a prueba tus conocimientos!</h2>
+            <p class="descripcion">Retos con comprobación automática en el editor de práctica.</p>
+            <div class="contenedor-ejercicios">
+                <div class="tarjeta-ejercicio"><h3>Retos de HTML</h3><p>Crea títulos, listas y enlaces.</p><a href="practica.html#retos">Practicar HTML →</a></div>
+                <div class="tarjeta-ejercicio"><h3>Retos de CSS</h3><p>Cambia colores y fondos.</p><a href="practica.html#retos">Practicar CSS →</a></div>
+                <div class="tarjeta-ejercicio"><h3>Retos de JavaScript</h3><p>Bucles y funciones.</p><a href="practica.html#retos">Practicar JavaScript →</a></div>
+                <div class="tarjeta-ejercicio"><h3>Retos de Python</h3><p>Funciones y condicionales.</p><a href="practica.html#retos">Practicar Python →</a></div>
+            </div>
+        </section>
+
+        <section id="cuestionarios">
+            <h2>Cuestionarios de programación</h2>
+            <p class="descripcion">Responde y comprueba cuánto has aprendido.</p>
+            <div class="contenedor-cuestionarios" id="contenedor-cuestionarios"></div>
+            <p id="contador-correctas" aria-live="polite">Respuestas correctas: 0</p>
+        </section>
+    </main>
+
+    <footer><p>CodeDesdeCero · Hecho para aprender juntos 💻</p></footer>
+
+    <script src="js/runner.js"></script>
+    <script src="js/javascript.js"></script>
+    <script src="js/panel.js"></script>
+</body>
+</html>

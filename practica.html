@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de código y retos | CodeDesdeCero</title>
+    <link rel="stylesheet" href="stylo/index.css">
+</head>
+<body class="portada">
+    <header class="encabezado">
+        <div class="logo"><h1>CodeDesdeCero</h1></div>
+        <button id="burger" type="button" aria-label="Abrir menú">☰</button>
+        <nav class="menu" id="menu" aria-label="Principal">
+            <a href="index.html">Inicio</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="javascript.html">JavaScript</a>
+            <a href="python.html">Python</a>
+        </nav>
+    </header>
+    <main class="portada">
+        <section id="libre" style="padding-top:40px">
+            <h2>Editor de código</h2>
+            <p class="descripcion">Escribe código, pulsa «Ejecutar» (o Ctrl + Enter) y mira el resultado. Tu trabajo se guarda en este navegador.</p>
+            <p><label for="lenguaje">Lenguaje: </label>
+            <select id="lenguaje">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="js">JavaScript</option>
+                <option value="py">Python</option>
+            </select></p>
+            <div id="editor-libre"></div>
+            <p><button type="button" class="mini" id="descargar">⬇ Descargar mi código</button></p>
+            <p class="descripcion">Python usa <code>input()</code> con una ventana emergente. La primera vez que ejecutes Python necesitas Internet.</p>
+        </section>
+        <section id="retos">
+            <h2>Retos</h2>
+            <p class="descripcion">Resuelve el reto, pulsa «Comprobar» y descubre si lo lograste.</p>
+            <p><label for="filtro">Mostrar: </label><select id="filtro"><option value="todos">Todos los retos</option><option value="html">HTML</option><option value="css">CSS</option><option value="js">JavaScript</option><option value="py">Python</option></select></p>
+            <p class="puntaje" id="puntaje-retos"></p>
+            <div id="lista-retos"></div>
+        </section>
+    </main>
+    <footer><p>CodeDesdeCero · Practica un poco cada día 💻</p></footer>
+    <script src="js/runner.js"></script>
+    <script src="js/practica.js"></script>
+</body>
+</html>

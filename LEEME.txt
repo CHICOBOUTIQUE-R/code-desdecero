@@ -1,0 +1,20 @@
+PROYECTO CODEDESDECERO (versión mejorada)
+
+Archivos:
+- index.html        Portada: cursos, ejemplos ejecutables, retos y cuestionarios
+- html.html         Curso de HTML (ampliado, con laboratorio y evaluación interactiva)
+- css.html, javascript.html, python.html   Cursos nuevos (el contenido está en js/cursos.js)
+- practica.html     Editor de código libre (HTML, CSS, JavaScript y Python) y retos
+- img/             Ilustraciones de estudiantes (SVG) de la introducción
+- js/panel.js       Panel de estudio (progreso, racha, logros)
+- stylo/index.css   Estilos de todo el sitio (stylo/html.css solo lo importa)
+- js/runner.js      Motor que ejecuta el código de los editores
+- js/cursos.js      Lecciones de CSS, JavaScript y Python (aquí puedes añadir más)
+- js/curso.js       Menú, progreso y evaluación de las páginas de curso
+- js/javascript.js  Script de la portada
+- js/practica.js    Editor libre y retos
+
+Notas:
+- Copia aquí tus imágenes: download.png, download (2).png y julo.png.
+- Python se ejecuta en el navegador y necesita Internet la primera vez.
+- Para ver el sitio completo abre index.html (mejor con la extensión Live Server de VS Code).
